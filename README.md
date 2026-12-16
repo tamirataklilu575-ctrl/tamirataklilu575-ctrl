@@ -148,10 +148,23 @@ A Python programming project demonstrating fundamental programming concepts and 
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tamirataklilu575-ctrl&show_icons=true&hide_border=true&rank_icon=github)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tamirataklilu575-ctrl&layout=compact&hide_border=true)
+### 📈 GitHub Overview
 
+<img src="https://github-readme-stats.vercel.app/api?username=tamiratakilu575-ctrl&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" height="180" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamiratakilu575-ctrl&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages" />
+
+### 🔥 Contribution Streak
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tamiratakilu575-ctrl&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+### 📉 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tamiratakilu575-ctrl&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+
+</div>
 ---
 
 ## 🎓 Education & Certifications
