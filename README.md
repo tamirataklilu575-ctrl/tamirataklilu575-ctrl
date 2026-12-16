@@ -152,16 +152,20 @@ A Python programming project demonstrating fundamental programming concepts and 
 
 ### 📈 GitHub Overview
 
-<img src="https://github-readme-stats.vercel.app/api?username=tamiratakilu575-ctrl&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamiratakilu575-ctrl&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="49%" />
+<a href="https://github.com/tamiratakilu575-ctrl">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tamiratakilu575-ctrl&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/tamiratakilu575-ctrl">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamiratakilu575-ctrl&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</a>
 
 ### 🔥 Contribution Streak
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tamiratakilu575-ctrl&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tamiratakilu575-ctrl&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 ### 📉 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tamiratakilu575-ctrl&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tamiratakilu575-ctrl&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 ---
