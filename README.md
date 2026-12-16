@@ -1,16 +1,18 @@
-
 # Hi 👋, I'm Aklilu Tamirat
 
 ### 🤖 Machine Learning Engineer | 💻 Full-Stack Web Developer
 
-I build practical software applications and explore Artificial Intelligence, Machine Learning, and data-driven solutions.
+I am a technology enthusiast and developer focused on building practical software applications and exploring Artificial Intelligence, Machine Learning, and data-driven solutions.
 
-- 🧠 Focused on Machine Learning, Python, and software development
-- 🐍 Building Python applications and working with data
-- 🌐 Developing web applications using Flask, HTML, CSS, and SQL databases
-- 🔬 Exploring applied Machine Learning through personal and collaborative projects
-- 🚀 Learning by building practical projects and continuously improving my skills
-- 📍 Based in Addis Ababa, Ethiopia
+I enjoy turning ideas into functional applications, solving real-world problems through technology, and collaborating with others to build meaningful projects.
+
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 💻 Building full-stack web applications and software solutions
+- 🐍 Working with Python, Flask, and data science libraries
+- 📊 Exploring data analysis, predictive modeling, and AI evaluation
+- 🤝 Experienced in individual and collaborative project development
+- 🚀 Building and deploying practical applications
+- 📍 Addis Ababa, Ethiopia
 
 📫 **Email:** tamirataklilu575@gmail.com  
 🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/aklilu-tamirat-579583443)  
@@ -18,7 +20,7 @@ I build practical software applications and explore Artificial Intelligence, Mac
 
 ---
 
-## 🛠️ My Technical Skills
+## 🛠️ Technical Skills
 
 ### 💻 Programming & Web Development
 
@@ -26,67 +28,109 @@ I build practical software applications and explore Artificial Intelligence, Mac
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 📊 Data & Machine Learning
+### 🤖 Data Science & Machine Learning
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-### 🗄️ Databases, Testing & Tools
+### 🗄️ Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+
+### 🧰 Development Tools & Platforms
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+### 📑 Productivity Tools
+
+![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏫 EduTrack — School Management System
+### 🏫 1. EduTrack — Multi-School Management System
 
-A full-stack web application for managing student records, daily attendance, academic marks, report cards, and CSV exports.
+A deployed school management web application designed for high schools to manage students, teachers, attendance, academic marks, and reports.
 
-**Tech Stack:** Python, Flask, Jinja2, PostgreSQL, SQLite, HTML, CSS, pytest
+**Tech Stack:** Python, Flask, PostgreSQL, SQLite, HTML, CSS, JavaScript, Jinja2, pytest.
 
-- 🔐 Role-based access for administrators and teachers
-- 📊 Attendance and academic result management
-- 🧪 Automated testing with pytest
-- ☁️ Deployed online using Render
+**Key Features:**
+- Multi-school architecture with separated school data.
+- Role-based access control for Owners, Admins, and Teachers.
+- Class-level teacher permissions.
+- Student records, attendance, and academic marks management.
+- Printable report cards and class performance reports.
+- CSV exports with spreadsheet formula-injection protection.
+- 300+ automated tests using pytest.
+- Deployed with Render and Neon PostgreSQL.
 
-🔗 [View Source Code](https://github.com/tamirataklilu575-ctrl/edutrack)  
-🌍 [Open Live Demo](https://edutrack-6jlc.onrender.com)
+🔗 [GitHub Repository](https://github.com/tamirataklilu575-ctrl/edutrack)  
+🌍 [Live Application](https://edutrack-6jlc.onrender.com)
 
-### 🧬 Derm AI — Skin Lesion Classification
+### 🧬 2. Derm-AI — Skin Lesion Classification
 
-A collaborative Machine Learning project exploring skin lesion image classification, including melanoma versus benign lesions.
+A collaborative Machine Learning project focused on classifying skin lesions into melanoma and benign categories.
 
-**Focus:** Computer Vision and Machine Learning
+**Focus:** Computer Vision, Deep Learning, and Medical Image Classification.
 
-🔗 [View Project on GitHub](https://github.com/tamirataklilu575-ctrl/Derm-AI)
-🌍 [Open Live Demo](https://dermai-r6gt.onrender.com/)
+**Key Areas:**
+- Skin lesion image classification.
+- CNN, RNN, and Vision Transformer approaches.
+- ISIC 2020 Dataset.
+- Collaborative AI project development.
 
+🔗 [GitHub Repository](https://github.com/tamirataklilu575-ctrl/Derm-AI)  
+🌍 [Live Demo](https://dermai-r6gt.onrender.com/)
 
-### 📈 PredictEd-EAI — Student Performance Prediction
+### 🏨 3. Enqu — Hotel Management System SaaS
 
-A Machine Learning project focused on predicting student academic performance using a supervised learning approach.
+A collaborative team project focused on developing a hotel Property Management System (PMS) for managing hotel operations.
 
-🔗 [View Project on GitHub](https://github.com/tamirataklilu575-ctrl/-PredictEd-EAI)
+**Technologies:** Laravel, PHP, React, TypeScript, Inertia.js, Tailwind CSS, and MySQL.
 
-### 🧮 Python Calculator App
+**Key Areas:**
+- Front Desk and Guest Management.
+- Room Reservations and Management.
+- Housekeeping and Maintenance.
+- Laundry and Valet Services.
+- Restaurant and Point of Sale (POS).
+- Billing, Reports, and Multi-Tenant SaaS Architecture.
 
-A programming project demonstrating calculator functionality and Python fundamentals.
+🔗 [GitHub Repository](https://github.com/Enku-Solutions/Enqu-hotel-Management-system-SaaS)
 
-🔗 [View Project on GitHub](https://github.com/tamirataklilu575-ctrl/Calculator-App)
+### 📈 4. PredictEd-EAI — Student Performance Prediction
 
-### 🌐 Personal Portfolio Website
+A Machine Learning project focused on analyzing student data and predicting academic performance using supervised learning approaches.
 
-My personal portfolio repository for showcasing my projects, technical skills, and development journey.
+**Focus:** Python, Data Analysis, and Machine Learning.
 
-🔗 [View Portfolio on GitHub](https://github.com/tamirataklilu575-ctrl/aklilu-portfolio-site)
+🔗 [GitHub Repository](https://github.com/tamirataklilu575-ctrl/-PredictEd-EAI)
+
+### 🏥 5. MediFlow — Clinic Management System
+
+An ongoing software development project focused on building a clinic management solution.
+
+**Status:** In Development.
+
+### 🧮 6. Python Calculator App
+
+A Python programming project demonstrating fundamental programming concepts and calculator functionality.
+
+🔗 [GitHub Repository](https://github.com/tamirataklilu575-ctrl/Calculator-App)
 
 ---
 
@@ -100,27 +144,47 @@ My personal portfolio repository for showcasing my projects, technical skills, a
 
 ## 🎓 Education & Certifications
 
-- **Ethiopian Artificial Intelligence Institute (EAII)** — Completed Machine Learning studies
+**Education**
+- Ethiopian Artificial Intelligence Institute (EAII) — Completed studies in Artificial Intelligence and Machine Learning.
+
+**Certifications**
 - Udacity — Programming Fundamentals
 - Udacity — AI Fundamentals
 - Udacity — Data Science Fundamentals
 - Udacity — Android Developers Fundamentals
+- Beta Mentor Africa — Python Bootcamp
+
+---
+
+## 📚 Training & Professional Development
+
+- **Konexio:** Technical training, freelancing, and professional profile development.
+- **Beta Mentor Africa:** Python Bootcamp participation and certification.
+- **Data Annotation & AI Evaluation:** Participation in data annotation and AI evaluation activities.
+- **XERJ:** AI and Data ecosystem participation; EduTrack accepted into Corpus Hub.
 
 ---
 
 ## 🌍 Languages
 
-- Amharic — Native
+- Amharic — Fluent
 - English — Fluent
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in opportunities involving Python development, Machine Learning, AI support, data-related projects, and web application development.
+I am interested in opportunities and collaborations involving:
+
+- Artificial Intelligence and Machine Learning
+- Python and Full-Stack Web Development
+- Data Annotation and AI Evaluation
+- Software Development and Technical Support
+- Data Science and Applied AI Projects
 
 📧 **Email:** tamirataklilu575@gmail.com  
 💼 **LinkedIn:** [Aklilu Tamirat](https://www.linkedin.com/in/aklilu-tamirat-579583443)  
-💻 **GitHub:** [Explore my repositories](https://github.com/tamirataklilu575-ctrl)
+💻 **GitHub:** [Explore my repositories](https://github.com/tamirataklilu575-ctrl)  
+🌐 **Portfolio:** [Visit my website](https://aklilu-portfolio-site.vercel.app)
 
-⭐ Thanks for visiting my profile! Feel free to explore my projects and follow my learning journey.
+⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
