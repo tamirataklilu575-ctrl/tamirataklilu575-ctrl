@@ -83,15 +83,6 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 </div>
 ---
 
-## 📚 Training & Professional Development
-
-- **Konexio:** Technical training, freelancing, and professional profile development.
-- **Beta Mentor Africa:** Python Bootcamp participation and certification.
-- **Data Annotation & AI Evaluation:** Participation in data annotation and AI evaluation activities.
-- **XERJ:** AI and Data ecosystem participation; EduTrack accepted into Corpus Hub.
-
----
-
 ## 🌍 Languages
 
 - English — Fluent
