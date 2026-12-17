@@ -95,7 +95,7 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 I am interested in opportunities and collaborations involving:
 
 - Artificial Intelligence and Machine Learning
-- Python and Full-Stack Web Development and Software Solutions
+- Python, Full-Stack Web Development and Software Solutions
 - Data Annotation and AI Evaluation
 - Software Development and Technical Support
 - Data Science and Applied AI Projects
