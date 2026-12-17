@@ -83,20 +83,6 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 </div>
 ---
 
-## 🎓 Education & Certifications
-
-**Education**
-- Ethiopian Artificial Intelligence Institute (EAII) — Completed studies in Artificial Intelligence and Machine Learning.
-
-**Certifications**
-- Udacity — Programming Fundamentals
-- Udacity — AI Fundamentals
-- Udacity — Data Science Fundamentals
-- Udacity — Android Developers Fundamentals
-- Beta Mentor Africa — Python Bootcamp
-
----
-
 ## 📚 Training & Professional Development
 
 - **Konexio:** Technical training, freelancing, and professional profile development.
@@ -108,8 +94,8 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 
 ## 🌍 Languages
 
-- Amharic — Fluent
 - English — Fluent
+- Amharic — Native
 
 ---
 
@@ -118,7 +104,7 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 I am interested in opportunities and collaborations involving:
 
 - Artificial Intelligence and Machine Learning
-- Python and Full-Stack Web Development
+- Python and Full-Stack Web Development and Software Solutions
 - Data Annotation and AI Evaluation
 - Software Development and Technical Support
 - Data Science and Applied AI Projects
